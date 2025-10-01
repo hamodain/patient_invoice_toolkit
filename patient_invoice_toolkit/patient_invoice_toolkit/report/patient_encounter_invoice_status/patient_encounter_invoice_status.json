@@ -1,0 +1,10 @@
+{
+    "doctype": "Report",
+    "name": "Patient Encounter Invoice Status",
+    "report_name": "Patient Encounter Invoice Status",
+    "ref_doctype": "Patient Encounter",
+    "report_type": "Script Report",
+    "is_standard": "Yes",
+    "module": "Patient Invoice Toolkit",
+    "disabled": 0
+}
