@@ -4,13 +4,24 @@ app_publisher = "hamodain"
 app_description = "Create invoices from patient encounters"
 app_email = "mehamodain1992@gmail.com"
 app_license = "mit"
-app_include_js = "/assets/patient_invoice_toolkit/js/encounter.js"
+
+# لو عندك ملف JS عام
+app_include_js = ["/assets/patient_invoice_toolkit/js/encounter.js"]
+
+# JS خاص بالدوك تايب
 doctype_js = {
     "Patient Encounter": "public/js/patient_encounter.js"
 }
-fixtures = ["Custom Field"]
-app_include_js = "/assets/patient_invoice_toolkit/js/encounter.js"
-fixtures = ["Report"]
+
+# جمع كل الـ fixtures في قائمة واحدة
+fixtures = [
+    "Custom Field",
+    "Report",
+    {
+        "doctype": "Client Script",
+        "filters": [["name", "in", ["Stock Entry-Items From Warehouses (OneClick)"]]],
+    },
+]
 
 # Apps
 # ------------------

@@ -9,6 +9,182 @@
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
+  "json": "",
+  "letter_head": "",
+  "modified": "2026-02-17 12:31:06.752392",
+  "module": "Healthx Appointments",
+  "name": "User Appointment Performance",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Patient Appointment",
+  "reference_report": null,
+  "report_name": "User Appointment Performance",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "User Appointment Performance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "User Appointment Performance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Physician"
+   },
+   {
+    "parent": "User Appointment Performance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Receptionist"
+   },
+   {
+    "parent": "User Appointment Performance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Healthcare Administrator"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "",
+  "letter_head": "",
+  "modified": "2026-02-17 12:30:32.877071",
+  "module": "Healthx Appointments",
+  "name": "User Appointment Drilldown",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Patient Appointment",
+  "reference_report": null,
+  "report_name": "User Appointment Drilldown",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "User Appointment Drilldown",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Healthcare Administrator"
+   },
+   {
+    "parent": "User Appointment Drilldown",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Operations"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-02-17 14:22:35.601831",
+  "module": "Dental Visit",
+  "name": "Service Bundle Profit",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Sales Invoice",
+  "reference_report": null,
+  "report_name": "Service Bundle Profit",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Service Bundle Profit",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Service Bundle Profit",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts Manager"
+   },
+   {
+    "parent": "Service Bundle Profit",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2025-10-14 12:46:14.030329",
+  "module": "Ksa",
+  "name": "KSA VAT",
+  "prepared_report": 1,
+  "query": null,
+  "ref_doctype": "GL Entry",
+  "reference_report": null,
+  "report_name": "KSA VAT",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "KSA VAT",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "KSA VAT",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts Manager"
+   },
+   {
+    "parent": "KSA VAT",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
   "json": null,
   "letter_head": "",
   "modified": "2017-06-23 04:46:43.209008",
@@ -678,6 +854,44 @@
   "timeout": 0
  },
  {
+  "add_total_row": 1,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2018-02-22 13:33:41.532005",
+  "module": "HR",
+  "name": "Employee Advance Summary",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Employee Advance",
+  "reference_report": null,
+  "report_name": "Employee Advance Summary",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Employee Advance Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
+   },
+   {
+    "parent": "Employee Advance Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Expense Approver"
+   }
+  ],
+  "timeout": 0
+ },
+ {
   "add_total_row": 0,
   "add_translate_data": 0,
   "columns": [],
@@ -727,7 +941,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:38:08.981095",
+  "modified": "2018-04-14 16:01:07.919565",
   "module": "Accounts",
   "name": "Consolidated Financial Statement",
   "prepared_report": 0,
@@ -742,7 +956,25 @@
     "parent": "Consolidated Financial Statement",
     "parentfield": "roles",
     "parenttype": "Report",
+    "role": "Accounts User"
+   },
+   {
+    "parent": "Consolidated Financial Statement",
+    "parentfield": "roles",
+    "parenttype": "Report",
     "role": "Auditor"
+   },
+   {
+    "parent": "Consolidated Financial Statement",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Sales User"
+   },
+   {
+    "parent": "Consolidated Financial Statement",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Purchase User"
    },
    {
     "parent": "Consolidated Financial Statement",
@@ -897,7 +1129,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:41:07.190012",
+  "modified": "2018-06-01 09:39:39.604944",
   "module": "Selling",
   "name": "Address And Contacts",
   "prepared_report": 0,
@@ -912,13 +1144,63 @@
     "parent": "Address And Contacts",
     "parentfield": "roles",
     "parenttype": "Report",
+    "role": "Sales User"
+   },
+   {
+    "parent": "Address And Contacts",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Purchase User"
+   },
+   {
+    "parent": "Address And Contacts",
+    "parentfield": "roles",
+    "parenttype": "Report",
     "role": "Maintenance User"
    },
    {
     "parent": "Address And Contacts",
     "parentfield": "roles",
     "parenttype": "Report",
-    "role": "Accounts Manager"
+    "role": "Accounts User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2018-06-04 10:44:04.694509",
+  "module": "HR",
+  "name": "Daily Work Summary Replies",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Daily Work Summary",
+  "reference_report": null,
+  "report_name": "Daily Work Summary Replies",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Daily Work Summary Replies",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
+   },
+   {
+    "parent": "Daily Work Summary Replies",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
    }
   ],
   "timeout": 0
@@ -2079,6 +2361,38 @@
   "timeout": 0
  },
  {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2020-05-28 00:08:08.097494",
+  "module": "Payroll",
+  "name": "Bank Remittance",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Payroll Entry",
+  "reference_report": null,
+  "report_name": "Bank Remittance",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Bank Remittance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
@@ -2467,6 +2781,56 @@
   "timeout": 0
  },
  {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2019-09-06 11:18:06.209397",
+  "module": "HR",
+  "name": "Employee Leave Balance Summary",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Employee",
+  "reference_report": null,
+  "report_name": "Employee Leave Balance Summary",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Employee Leave Balance Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
+   },
+   {
+    "parent": "Employee Leave Balance Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Employee Leave Balance Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Employee Leave Balance Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Leave Approver"
+   }
+  ],
+  "timeout": 0
+ },
+ {
   "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
@@ -2576,6 +2940,62 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Sales Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 1,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2020-03-02 15:13:16.273493",
+  "module": "Healthcare",
+  "name": "Patient Appointment Analytics",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Patient Appointment",
+  "reference_report": null,
+  "report_name": "Patient Appointment Analytics",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Patient Appointment Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Healthcare Administrator"
+   },
+   {
+    "parent": "Patient Appointment Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "LabTest Approver"
+   },
+   {
+    "parent": "Patient Appointment Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Physician"
+   },
+   {
+    "parent": "Patient Appointment Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Nursing User"
+   },
+   {
+    "parent": "Patient Appointment Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Laboratory User"
    }
   ],
   "timeout": 0
@@ -2981,6 +3401,88 @@
   "is_standard": "Yes",
   "javascript": null,
   "json": null,
+  "letter_head": null,
+  "modified": "2020-05-12 13:52:50.631086",
+  "module": "HR",
+  "name": "Employee Analytics",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Employee",
+  "reference_report": null,
+  "report_name": "Employee Analytics",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Employee Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
+   },
+   {
+    "parent": "Employee Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Employee Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2020-05-14 16:28:45.743869",
+  "module": "HR",
+  "name": "Recruitment Analytics",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Staffing Plan",
+  "reference_report": null,
+  "report_name": "Recruitment Analytics",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Recruitment Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Recruitment Analytics",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
   "letter_head": "",
   "modified": "2020-05-15 05:18:55.838030",
   "module": "Manufacturing",
@@ -3084,6 +3586,188 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Stock User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2023-11-16 20:58:59.156949",
+  "module": "Payroll",
+  "name": "Income Tax Deductions",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Salary Slip",
+  "reference_report": null,
+  "report_name": "Income Tax Deductions",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Income Tax Deductions",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Income Tax Deductions",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Income Tax Deductions",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
+   },
+   {
+    "parent": "Income Tax Deductions",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee Self Service"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2022-06-26 18:54:19.305763",
+  "module": "Payroll",
+  "name": "Provident Fund Deductions",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Salary Slip",
+  "reference_report": null,
+  "report_name": "Provident Fund Deductions",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2022-06-26 19:02:26.306348",
+  "module": "Payroll",
+  "name": "Professional Tax Deductions",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Salary Slip",
+  "reference_report": null,
+  "report_name": "Professional Tax Deductions",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2020-06-16 18:38:23.680185",
+  "module": "Payroll",
+  "name": "Salary Payments via ECS",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Salary Slip",
+  "reference_report": null,
+  "report_name": "Salary Payments via ECS",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Salary Payments via ECS",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Salary Payments via ECS",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2020-06-16 18:43:43.107246",
+  "module": "Payroll",
+  "name": "Salary Payments Based On Payment Mode",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Salary Slip",
+  "reference_report": null,
+  "report_name": "Salary Payments Based On Payment Mode",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Salary Payments Based On Payment Mode",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Salary Payments Based On Payment Mode",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Salary Payments Based On Payment Mode",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
    }
   ],
   "timeout": 0
@@ -3421,6 +4105,56 @@
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
+  "json": "{}",
+  "letter_head": null,
+  "modified": "2020-11-23 19:40:20.227591",
+  "module": "Healthcare",
+  "name": "Inpatient Medication Orders",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Inpatient Medication Order",
+  "reference_report": null,
+  "report_name": "Inpatient Medication Orders",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Inpatient Medication Orders",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Inpatient Medication Orders",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Healthcare Administrator"
+   },
+   {
+    "parent": "Inpatient Medication Orders",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Nursing User"
+   },
+   {
+    "parent": "Inpatient Medication Orders",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Physician"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
   "json": null,
   "letter_head": null,
   "modified": "2020-12-27 11:43:42.677584",
@@ -3593,6 +4327,44 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
+  "modified": "2022-06-23 20:11:16.295495",
+  "module": "HR",
+  "name": "Employee Hours Utilization Based On Timesheet",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Timesheet",
+  "reference_report": null,
+  "report_name": "Employee Hours Utilization Based On Timesheet",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Employee Hours Utilization Based On Timesheet",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Employee Hours Utilization Based On Timesheet",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
   "modified": "2021-04-09 16:48:59.548018",
   "module": "Accounts",
   "name": "Dimension-wise Accounts Balance Report",
@@ -3604,6 +4376,74 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2022-06-23 15:50:48.490866",
+  "module": "HR",
+  "name": "Project Profitability",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Timesheet",
+  "reference_report": null,
+  "report_name": "Project Profitability",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Project Profitability",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Project Profitability",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
+   },
+   {
+    "parent": "Project Profitability",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
+   },
+   {
+    "parent": "Project Profitability",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Projects User"
+   },
+   {
+    "parent": "Project Profitability",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Manufacturing User"
+   },
+   {
+    "parent": "Project Profitability",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee Self Service"
+   },
+   {
+    "parent": "Project Profitability",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   }
+  ],
   "timeout": 0
  },
  {
@@ -4014,6 +4854,56 @@
   "is_standard": "Yes",
   "javascript": null,
   "json": null,
+  "letter_head": null,
+  "modified": "2021-11-10 09:27:19.153846",
+  "module": "Healthcare",
+  "name": "Diagnosis Trends",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Patient Encounter Diagnosis",
+  "reference_report": null,
+  "report_name": "Diagnosis Trends",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Diagnosis Trends",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Healthcare Administrator"
+   },
+   {
+    "parent": "Diagnosis Trends",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Nursing User"
+   },
+   {
+    "parent": "Diagnosis Trends",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Physician"
+   },
+   {
+    "parent": "Diagnosis Trends",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
   "letter_head": "Gadgets International",
   "modified": "2021-11-22 17:36:14.999091",
   "module": "Manufacturing",
@@ -4037,6 +4927,50 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Stock User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": "Test",
+  "modified": "2021-12-05 19:47:18.332319",
+  "module": "HR",
+  "name": "Employee Exits",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Exit Interview",
+  "reference_report": null,
+  "report_name": "Employee Exits",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Employee Exits",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Employee Exits",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Employee Exits",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
    }
   ],
   "timeout": 0
@@ -4169,6 +5103,56 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Stock User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": "",
+  "modified": "2022-02-23 13:07:30.347861",
+  "module": "Payroll",
+  "name": "Income Tax Computation",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Salary Slip",
+  "reference_report": null,
+  "report_name": "Income Tax Computation",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Income Tax Computation",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
+   },
+   {
+    "parent": "Income Tax Computation",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Income Tax Computation",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Income Tax Computation",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee Self Service"
    }
   ],
   "timeout": 0
@@ -4347,6 +5331,62 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "System Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2023-03-30 18:50:42.394262",
+  "module": "HR",
+  "name": "Appraisal Overview",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Appraisal",
+  "reference_report": "",
+  "report_name": "Appraisal Overview",
+  "report_script": "",
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Appraisal Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
+   },
+   {
+    "parent": "Appraisal Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Appraisal Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Appraisal Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee Self Service"
+   },
+   {
+    "parent": "Appraisal Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
    }
   ],
   "timeout": 0
@@ -4639,6 +5679,62 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
+  "modified": "2023-08-04 11:29:44.327488",
+  "module": "HR",
+  "name": "Shift Attendance",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Attendance",
+  "reference_report": null,
+  "report_name": "Shift Attendance",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Shift Attendance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Shift Attendance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Shift Attendance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Shift Attendance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee Self Service"
+   },
+   {
+    "parent": "Shift Attendance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
   "modified": "2023-09-20 10:44:19.414449",
   "module": "Stock",
   "name": "Stock Ledger Variance",
@@ -4686,6 +5782,56 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Sales Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": "Frappe",
+  "modified": "2024-04-07 14:46:16.056637",
+  "module": "HR",
+  "name": "Leave Ledger",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Leave Ledger Entry",
+  "reference_report": null,
+  "report_name": "Leave Ledger",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Leave Ledger",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Leave Ledger",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Leave Ledger",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Leave Ledger",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Employee"
    }
   ],
   "timeout": 0
@@ -5009,33 +6155,8 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-10-02 17:01:26.558234",
-  "module": "Patient Invoice Toolkit",
-  "name": "Patient Encounter Invoice Status",
-  "prepared_report": 0,
-  "query": null,
-  "ref_doctype": "Patient Encounter",
-  "reference_report": null,
-  "report_name": "Patient Encounter Invoice Status",
-  "report_script": null,
-  "report_type": "Script Report",
-  "roles": [],
-  "timeout": 0
- },
- {
-  "add_total_row": 0,
-  "add_translate_data": 0,
-  "columns": [],
-  "disabled": 0,
-  "docstatus": 0,
-  "doctype": "Report",
-  "filters": [],
-  "is_standard": "Yes",
-  "javascript": null,
-  "json": null,
-  "letter_head": null,
-  "modified": "2025-09-11 18:25:02.953025",
-  "module": "HealthX",
+  "modified": "2020-07-30 18:53:20.102873",
+  "module": "Healthcare",
   "name": "Lab Test Report",
   "prepared_report": 0,
   "query": null,
@@ -5068,204 +6189,6 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Healthcare Administrator"
-   },
-   {
-    "parent": "Lab Test Report",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Receptionist"
-   },
-   {
-    "parent": "Lab Test Report",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Physician"
-   }
-  ],
-  "timeout": 0
- },
- {
-  "add_total_row": 1,
-  "add_translate_data": 0,
-  "columns": [],
-  "disabled": 0,
-  "docstatus": 0,
-  "doctype": "Report",
-  "filters": [],
-  "is_standard": "Yes",
-  "javascript": null,
-  "json": null,
-  "letter_head": null,
-  "modified": "2025-08-21 17:02:34.670513",
-  "module": "HealthX",
-  "name": "Patient Appointment Analytics",
-  "prepared_report": 0,
-  "query": null,
-  "ref_doctype": "Patient Appointment",
-  "reference_report": null,
-  "report_name": "Patient Appointment Analytics",
-  "report_script": null,
-  "report_type": "Script Report",
-  "roles": [
-   {
-    "parent": "Patient Appointment Analytics",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Healthcare Administrator"
-   },
-   {
-    "parent": "Patient Appointment Analytics",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "LabTest Approver"
-   },
-   {
-    "parent": "Patient Appointment Analytics",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Physician"
-   },
-   {
-    "parent": "Patient Appointment Analytics",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Nursing User"
-   },
-   {
-    "parent": "Patient Appointment Analytics",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Laboratory User"
-   },
-   {
-    "parent": "Patient Appointment Analytics",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Receptionist"
-   }
-  ],
-  "timeout": 0
- },
- {
-  "add_total_row": 0,
-  "add_translate_data": 0,
-  "columns": [],
-  "disabled": 0,
-  "docstatus": 0,
-  "doctype": "Report",
-  "filters": [],
-  "is_standard": "Yes",
-  "javascript": null,
-  "json": "{}",
-  "letter_head": null,
-  "modified": "2025-09-10 17:16:12.640104",
-  "module": "HealthX",
-  "name": "Inpatient Medication Orders",
-  "prepared_report": 0,
-  "query": null,
-  "ref_doctype": "Inpatient Medication Order",
-  "reference_report": null,
-  "report_name": "Inpatient Medication Orders",
-  "report_script": null,
-  "report_type": "Script Report",
-  "roles": [
-   {
-    "parent": "Inpatient Medication Orders",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "System Manager"
-   },
-   {
-    "parent": "Inpatient Medication Orders",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Healthcare Administrator"
-   },
-   {
-    "parent": "Inpatient Medication Orders",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Nursing User"
-   },
-   {
-    "parent": "Inpatient Medication Orders",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Physician"
-   },
-   {
-    "parent": "Inpatient Medication Orders",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Receptionist"
-   }
-  ],
-  "timeout": 0
- },
- {
-  "add_total_row": 0,
-  "add_translate_data": 0,
-  "columns": [],
-  "disabled": 0,
-  "docstatus": 0,
-  "doctype": "Report",
-  "filters": [],
-  "is_standard": "Yes",
-  "javascript": null,
-  "json": null,
-  "letter_head": null,
-  "modified": "2025-09-11 18:22:41.366398",
-  "module": "HealthX",
-  "name": "Diagnosis Trends",
-  "prepared_report": 0,
-  "query": null,
-  "ref_doctype": "Patient Encounter",
-  "reference_report": null,
-  "report_name": "Diagnosis Trends",
-  "report_script": null,
-  "report_type": "Script Report",
-  "roles": [
-   {
-    "parent": "Diagnosis Trends",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Healthcare Administrator"
-   },
-   {
-    "parent": "Diagnosis Trends",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Physician"
-   },
-   {
-    "parent": "Diagnosis Trends",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "System Manager"
-   },
-   {
-    "parent": "Diagnosis Trends",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Laboratory User"
-   },
-   {
-    "parent": "Diagnosis Trends",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "LabTest Approver"
-   },
-   {
-    "parent": "Diagnosis Trends",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Nursing User"
-   },
-   {
-    "parent": "Diagnosis Trends",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Receptionist"
    }
   ],
   "timeout": 0
@@ -5307,7 +6230,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:46:36.849934",
+  "modified": "2018-09-07 12:18:21.850851",
   "module": "Accounts",
   "name": "Balance Sheet",
   "prepared_report": 0,
@@ -5322,6 +6245,12 @@
     "parent": "Balance Sheet",
     "parentfield": "roles",
     "parenttype": "Report",
+    "role": "Accounts User"
+   },
+   {
+    "parent": "Balance Sheet",
+    "parentfield": "roles",
+    "parenttype": "Report",
     "role": "Accounts Manager"
    },
    {
@@ -5345,7 +6274,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:37:40.106793",
+  "modified": "2017-02-24 20:12:40.282376",
   "module": "Accounts",
   "name": "Profit and Loss Statement",
   "prepared_report": 0,
@@ -5360,6 +6289,12 @@
     "parent": "Profit and Loss Statement",
     "parentfield": "roles",
     "parenttype": "Report",
+    "role": "Accounts User"
+   },
+   {
+    "parent": "Profit and Loss Statement",
+    "parentfield": "roles",
+    "parenttype": "Report",
     "role": "Accounts Manager"
    },
    {
@@ -5383,7 +6318,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:37:27.718031",
+  "modified": "2017-02-24 20:12:33.520866",
   "module": "Accounts",
   "name": "Trial Balance",
   "prepared_report": 0,
@@ -5394,6 +6329,12 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [
+   {
+    "parent": "Trial Balance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
+   },
    {
     "parent": "Trial Balance",
     "parentfield": "roles",
@@ -5421,7 +6362,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:40:38.169696",
+  "modified": "2017-02-24 20:12:08.631210",
   "module": "Selling",
   "name": "Customer Credit Balance",
   "prepared_report": 0,
@@ -5432,6 +6373,12 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [
+   {
+    "parent": "Customer Credit Balance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Sales User"
+   },
    {
     "parent": "Customer Credit Balance",
     "parentfield": "roles",
@@ -5448,7 +6395,19 @@
     "parent": "Customer Credit Balance",
     "parentfield": "roles",
     "parenttype": "Report",
+    "role": "Stock User"
+   },
+   {
+    "parent": "Customer Credit Balance",
+    "parentfield": "roles",
+    "parenttype": "Report",
     "role": "Stock Manager"
+   },
+   {
+    "parent": "Customer Credit Balance",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
    },
    {
     "parent": "Customer Credit Balance",
@@ -5471,10 +6430,10 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-10-02 12:46:22.789804",
+  "modified": "2020-04-30 13:46:14.680354",
   "module": "Stock",
   "name": "Stock Balance",
-  "prepared_report": 1,
+  "prepared_report": 0,
   "query": "",
   "ref_doctype": "Stock Ledger Entry",
   "reference_report": null,
@@ -5493,12 +6452,6 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Accounts Manager"
-   },
-   {
-    "parent": "Stock Balance",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Stock Manager"
    }
   ],
   "timeout": 0
@@ -5673,7 +6626,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:40:01.879590",
+  "modified": "2017-02-24 20:09:30.979664",
   "module": "Accounts",
   "name": "Trial Balance for Party",
   "prepared_report": 0,
@@ -5684,6 +6637,12 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [
+   {
+    "parent": "Trial Balance for Party",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
+   },
    {
     "parent": "Trial Balance for Party",
     "parentfield": "roles",
@@ -5711,7 +6670,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:37:53.045333",
+  "modified": "2017-02-24 20:09:19.748690",
   "module": "Accounts",
   "name": "Cash Flow",
   "prepared_report": 0,
@@ -5722,6 +6681,12 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [
+   {
+    "parent": "Cash Flow",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
+   },
    {
     "parent": "Cash Flow",
     "parentfield": "roles",
@@ -5887,6 +6852,50 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
+  "modified": "2017-02-24 20:05:17.833885",
+  "module": "HR",
+  "name": "Employees working on a holiday",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Attendance",
+  "reference_report": null,
+  "report_name": "Employees working on a holiday",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Employees working on a holiday",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Employees working on a holiday",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Employees working on a holiday",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
   "modified": "2017-02-24 20:04:58.784351",
   "module": "Buying",
   "name": "Supplier Quotation Comparison",
@@ -5937,7 +6946,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:39:16.215538",
+  "modified": "2017-02-24 20:03:58.156580",
   "module": "Accounts",
   "name": "Profitability Analysis",
   "prepared_report": 0,
@@ -5952,6 +6961,12 @@
     "parent": "Profitability Analysis",
     "parentfield": "roles",
     "parenttype": "Report",
+    "role": "Accounts User"
+   },
+   {
+    "parent": "Profitability Analysis",
+    "parentfield": "roles",
+    "parenttype": "Report",
     "role": "Accounts Manager"
    },
    {
@@ -5959,6 +6974,38 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Auditor"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 1,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2021-05-16 22:48:22.767535",
+  "module": "HR",
+  "name": "Vehicle Expenses",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Vehicle",
+  "reference_report": null,
+  "report_name": "Vehicle Expenses",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Vehicle Expenses",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Fleet Manager"
    }
   ],
   "timeout": 0
@@ -5997,6 +7044,88 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Accounts Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2022-06-23 19:59:29.747039",
+  "module": "HR",
+  "name": "Unpaid Expense Claim",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Expense Claim",
+  "reference_report": null,
+  "report_name": "Unpaid Expense Claim",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Unpaid Expense Claim",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   },
+   {
+    "parent": "Unpaid Expense Claim",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Expense Approver"
+   },
+   {
+    "parent": "Unpaid Expense Claim",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 1,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2020-05-28 00:07:18.576661",
+  "module": "Payroll",
+  "name": "Salary Register",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Salary Slip",
+  "reference_report": null,
+  "report_name": "Salary Register",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Salary Register",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Salary Register",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
    }
   ],
   "timeout": 0
@@ -6063,6 +7192,50 @@
   "javascript": null,
   "json": "{\"add_total_row\": 0, \"sort_by\": \"Serial No.modified\", \"sort_order\": \"desc\", \"sort_by_next\": null, \"filters\": [[\"Serial No\", \"warehouse\", \"=\", \"\"]], \"sort_order_next\": \"desc\", \"columns\": [[\"name\", \"Serial No\"], [\"item_code\", \"Serial No\"], [\"amc_expiry_date\", \"Serial No\"], [\"maintenance_status\", \"Serial No\"],[\"item_name\", \"Serial No\"], [\"description\", \"Serial No\"], [\"item_group\", \"Serial No\"], [\"brand\", \"Serial No\"]]}",
   "letter_head": null,
+  "modified": "2025-04-24 13:07:23.451182",
+  "module": "Stock",
+  "name": "Serial No Warranty Expiry",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Serial No",
+  "reference_report": null,
+  "report_name": "Serial No Warranty Expiry",
+  "report_script": null,
+  "report_type": "Report Builder",
+  "roles": [
+   {
+    "parent": "Serial No Warranty Expiry",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Item Manager"
+   },
+   {
+    "parent": "Serial No Warranty Expiry",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Stock Manager"
+   },
+   {
+    "parent": "Serial No Warranty Expiry",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Stock User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "{\"add_total_row\": 0, \"sort_by\": \"Serial No.modified\", \"sort_order\": \"desc\", \"sort_by_next\": null, \"filters\": [[\"Serial No\", \"warehouse\", \"=\", \"\"]], \"sort_order_next\": \"desc\", \"columns\": [[\"name\", \"Serial No\"], [\"item_code\", \"Serial No\"], [\"amc_expiry_date\", \"Serial No\"], [\"maintenance_status\", \"Serial No\"],[\"item_name\", \"Serial No\"], [\"description\", \"Serial No\"], [\"item_group\", \"Serial No\"], [\"brand\", \"Serial No\"]]}",
+  "letter_head": null,
   "modified": "2024-09-26 13:07:23.451182",
   "module": "Stock",
   "name": "Serial No Service Contract Expiry",
@@ -6105,36 +7278,36 @@
   "filters": [],
   "is_standard": "Yes",
   "javascript": null,
-  "json": "{\"add_total_row\": 0, \"sort_by\": \"Serial No.modified\", \"sort_order\": \"desc\", \"sort_by_next\": null, \"filters\": [[\"Serial No\", \"warehouse\", \"=\", \"\"]], \"sort_order_next\": \"desc\", \"columns\": [[\"name\", \"Serial No\"], [\"item_code\", \"Serial No\"], [\"amc_expiry_date\", \"Serial No\"], [\"maintenance_status\", \"Serial No\"],[\"item_name\", \"Serial No\"], [\"description\", \"Serial No\"], [\"item_group\", \"Serial No\"], [\"brand\", \"Serial No\"]]}",
+  "json": null,
   "letter_head": null,
-  "modified": "2025-04-24 13:07:23.451182",
-  "module": "Stock",
-  "name": "Serial No Warranty Expiry",
+  "modified": "2023-11-17 13:28:40.669200",
+  "module": "HR",
+  "name": "Employee Leave Balance",
   "prepared_report": 0,
   "query": null,
-  "ref_doctype": "Serial No",
+  "ref_doctype": "Employee",
   "reference_report": null,
-  "report_name": "Serial No Warranty Expiry",
+  "report_name": "Employee Leave Balance",
   "report_script": null,
-  "report_type": "Report Builder",
+  "report_type": "Script Report",
   "roles": [
    {
-    "parent": "Serial No Warranty Expiry",
+    "parent": "Employee Leave Balance",
     "parentfield": "roles",
     "parenttype": "Report",
-    "role": "Item Manager"
+    "role": "HR User"
    },
    {
-    "parent": "Serial No Warranty Expiry",
+    "parent": "Employee Leave Balance",
     "parentfield": "roles",
     "parenttype": "Report",
-    "role": "Stock Manager"
+    "role": "HR Manager"
    },
    {
-    "parent": "Serial No Warranty Expiry",
+    "parent": "Employee Leave Balance",
     "parentfield": "roles",
     "parenttype": "Report",
-    "role": "Stock User"
+    "role": "Employee"
    }
   ],
   "timeout": 0
@@ -6183,7 +7356,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:39:03.684983",
+  "modified": "2025-01-27 18:40:24.493829",
   "module": "Accounts",
   "name": "Gross Profit",
   "prepared_report": 0,
@@ -6199,6 +7372,12 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Accounts Manager"
+   },
+   {
+    "parent": "Gross Profit",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
    }
   ],
   "timeout": 0
@@ -6573,22 +7752,116 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:41:39.224144",
-  "module": "Accounts",
-  "name": "Sales Partners Commission",
+  "modified": "2017-02-24 20:18:13.011024",
+  "module": "HR",
+  "name": "Employee Birthday",
   "prepared_report": 0,
-  "query": "SELECT\n    sales_partner as \"Sales Partner:Link/Sales Partner:220\",\n\tsum(base_net_total) as \"Invoiced Amount (Excl. Tax):Currency:220\",\n\tsum(amount_eligible_for_commission) as \"Amount Eligible for Commission:Currency:220\",\n\tsum(total_commission) as \"Total Commission:Currency:170\",\n\tsum(total_commission)*100/sum(amount_eligible_for_commission) as \"Average Commission Rate:Percent:220\"\nFROM\n\t`tabSales Invoice`\nWHERE\n\tdocstatus = 1 and ifnull(base_net_total, 0) > 0 and ifnull(total_commission, 0) > 0\nGROUP BY\n\tsales_partner\nORDER BY\n\t\"Total Commission:Currency:120\"",
-  "ref_doctype": "Sales Invoice",
+  "query": null,
+  "ref_doctype": "Employee",
   "reference_report": null,
-  "report_name": "Sales Partners Commission",
+  "report_name": "Employee Birthday",
   "report_script": null,
-  "report_type": "Query Report",
+  "report_type": "Script Report",
   "roles": [
    {
-    "parent": "Sales Partners Commission",
+    "parent": "Employee Birthday",
     "parentfield": "roles",
     "parenttype": "Report",
-    "role": "Accounts Manager"
+    "role": "Employee"
+   },
+   {
+    "parent": "Employee Birthday",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Employee Birthday",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "{\"add_total_row\": 0, \"sort_by\": \"Employee.bank_ac_no\", \"sort_order\": \"desc\", \"sort_by_next\": \"\", \"filters\": [], \"sort_order_next\": \"desc\", \"columns\": [[\"name\", \"Employee\"], [\"employee_number\", \"Employee\"], [\"date_of_joining\", \"Employee\"], [\"branch\", \"Employee\"], [\"department\", \"Employee\"], [\"designation\", \"Employee\"], [\"gender\", \"Employee\"], [\"status\", \"Employee\"], [\"company\", \"Employee\"], [\"employment_type\", \"Employee\"], [\"reports_to\", \"Employee\"], [\"company_email\", \"Employee\"]]}",
+  "letter_head": null,
+  "modified": "2017-02-24 20:01:38.681441",
+  "module": "HR",
+  "name": "Employee Information",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Employee",
+  "reference_report": null,
+  "report_name": "Employee Information",
+  "report_script": null,
+  "report_type": "Report Builder",
+  "roles": [
+   {
+    "parent": "Employee Information",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Employee Information",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2017-02-24 20:16:50.550242",
+  "module": "HR",
+  "name": "Monthly Attendance Sheet",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Attendance",
+  "reference_report": null,
+  "report_name": "Monthly Attendance Sheet",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Monthly Attendance Sheet",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Monthly Attendance Sheet",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR User"
+   },
+   {
+    "parent": "Monthly Attendance Sheet",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "HR Manager"
    }
   ],
   "timeout": 0
@@ -7143,7 +8416,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:39:27.203583",
+  "modified": "2018-02-21 01:28:03.622485",
   "module": "Accounts",
   "name": "Sales Invoice Trends",
   "prepared_report": 0,
@@ -7159,6 +8432,12 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Accounts Manager"
+   },
+   {
+    "parent": "Sales Invoice Trends",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
    }
   ],
   "timeout": 0
@@ -7269,7 +8548,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:39:38.424273",
+  "modified": "2018-02-21 01:28:31.261299",
   "module": "Accounts",
   "name": "Purchase Invoice Trends",
   "prepared_report": 0,
@@ -7280,6 +8559,18 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [
+   {
+    "parent": "Purchase Invoice Trends",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
+   },
+   {
+    "parent": "Purchase Invoice Trends",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Purchase User"
+   },
    {
     "parent": "Purchase Invoice Trends",
     "parentfield": "roles",
@@ -7941,7 +9232,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-10-02 12:45:50.532909",
+  "modified": "2017-02-24 20:14:07.626391",
   "module": "Stock",
   "name": "Stock Ledger",
   "prepared_report": 0,
@@ -7963,12 +9254,6 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "Accounts Manager"
-   },
-   {
-    "parent": "Stock Ledger",
-    "parentfield": "roles",
-    "parenttype": "Report",
-    "role": "Stock Manager"
    }
   ],
   "timeout": 0
@@ -7985,7 +9270,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2025-09-23 00:40:11.672906",
+  "modified": "2017-02-24 20:16:43.005325",
   "module": "Accounts",
   "name": "Payment Period Based On Invoice Date",
   "prepared_report": 0,
@@ -7996,6 +9281,12 @@
   "report_script": null,
   "report_type": "Script Report",
   "roles": [
+   {
+    "parent": "Payment Period Based On Invoice Date",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
+   },
    {
     "parent": "Payment Period Based On Invoice Date",
     "parentfield": "roles",
@@ -8160,7 +9451,7 @@
   "timeout": 0
  },
  {
-  "add_total_row": 0,
+  "add_total_row": 1,
   "add_translate_data": 0,
   "columns": [],
   "disabled": 0,
@@ -8335,6 +9626,44 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
+  "modified": "2025-07-17 23:16:19.892044",
+  "module": "Accounts",
+  "name": "Sales Partners Commission",
+  "prepared_report": 0,
+  "query": "SELECT\n   sales_partner as \"Sales Partner:Link / Sales Partner:220\",\n   sum(base_net_total) as \"Invoiced Amount (Excl. Tax):Currency:220\",\n   sum(amount_eligible_for_commission) as \"Amount Eligible for Commission:Currency:220\",\n   sum(total_commission) as \"Total Commission:Currency:170\",\n   sum(total_commission)*100 / sum(amount_eligible_for_commission) as \"Average Commission Rate:Percent:220\"\nFROM\n   (\n      SELECT\n         sales_partner,\n         base_net_total,\n         total_commission,\n         amount_eligible_for_commission\n      FROM\n         `tabSales Invoice` \n      WHERE\n         docstatus = 1\n         AND IFNULL(base_net_total, 0) > 0\n         AND IFNULL(total_commission, 0) > 0\n\n      UNION ALL\n\n      SELECT\n         sales_partner,\n         base_net_total,\n         total_commission,\n         amount_eligible_for_commission\n      FROM\n         `tabPOS Invoice`\n      WHERE\n         docstatus = 1\n         AND IFNULL(base_net_total, 0) > 0\n         AND IFNULL(total_commission, 0) > 0\n   ) AS sub\nGROUP BY\n   sales_partner\nORDER BY\n   \"Total Commission:Currency:120\"",
+  "ref_doctype": "Sales Invoice",
+  "reference_report": null,
+  "report_name": "Sales Partners Commission",
+  "report_script": null,
+  "report_type": "Query Report",
+  "roles": [
+   {
+    "parent": "Sales Partners Commission",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts Manager"
+   },
+   {
+    "parent": "Sales Partners Commission",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Accounts User"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
   "modified": "2023-11-08 20:17:05.774211",
   "module": "Accounts",
   "name": "Asset Depreciation Ledger",
@@ -8353,6 +9682,87 @@
     "role": "Accounts User"
    }
   ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-02-17 14:32:16.399444",
+  "module": "HealthX",
+  "name": "Doctor Appointments Launcher",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Patient Appointment",
+  "reference_report": null,
+  "report_name": "Doctor Appointments Launcher",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Doctor Appointments Launcher",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Doctor Appointments Launcher",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Physician"
+   },
+   {
+    "parent": "Doctor Appointments Launcher",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Workspace Manager"
+   },
+   {
+    "parent": "Doctor Appointments Launcher",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Healthcare Administrator"
+   },
+   {
+    "parent": "Doctor Appointments Launcher",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Operations"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2025-10-15 15:48:07.457311",
+  "module": "Patient Invoice Toolkit",
+  "name": "Patient Encounter Invoice Status",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Patient Encounter",
+  "reference_report": null,
+  "report_name": "Patient Encounter Invoice Status",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [],
   "timeout": 0
  }
 ]
